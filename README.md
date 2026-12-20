@@ -2,6 +2,8 @@
 
 **[📷 화면 체험하기](https://kimwooyoung-wq.github.io/shot-recipe/)　 ·　 [기능 정리 PDF](docs/shot-recipe.pdf)　 ·　 [15주 과제](https://github.com/kimwooyoung-wq/shot-recipe/issues)　 ·　 [PR 제출 안내](CONTRIBUTING.md)**
 
+[첫 주 가입과 과제 제출 따라하기](WEEK01.md)
+
 ## 샷레시피는 어떻게 찍나요?
 
 친구에게 휴대폰을 건넬 때 원하는 사진을 먼저 보여 주세요. 점선에 맞춰 잠깐 멈추면 앱이 얼굴 밝기와 색감을 조절하고 셔터를 누릅니다. Android 모바일 캡스톤의 개발 시안입니다.
