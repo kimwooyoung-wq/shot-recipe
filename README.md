@@ -1,4 +1,4 @@
-[![홍콩 노을 촬영 시연](docs/harbour.jpg)](https://kimwooyoung-wq.github.io/shot-recipe/)
+[![홍콩 노을 촬영 시연](docs/demo.gif)](https://kimwooyoung-wq.github.io/shot-recipe/)
 
 **[▶ AI 구도와 줌 시연](https://kimwooyoung-wq.github.io/shot-recipe/)** · [사진 출처](https://unsplash.com/photos/A4exB9E_-64)
 
