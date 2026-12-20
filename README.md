@@ -1,6 +1,11 @@
-![샷레시피 | 구도만 잡으면, 고른 사진처럼](docs/cover.svg)
+[![홍콩 노을 촬영 시연](docs/demo.gif)](https://kimwooyoung-wq.github.io/shot-recipe/)
+
+**[▶ AI 구도와 줌 시연](https://kimwooyoung-wq.github.io/shot-recipe/)** · [사진 출처](https://unsplash.com/photos/A4exB9E_-64)
+
 
 **[📷 화면 체험하기](https://kimwooyoung-wq.github.io/shot-recipe/)　 ·　 [기능 정리 PDF](docs/shot-recipe.pdf)　 ·　 [15주 과제](https://github.com/kimwooyoung-wq/shot-recipe/issues)　 ·　 [PR 제출 안내](CONTRIBUTING.md)**
+
+[첫 주 가입과 과제 제출 따라하기](WEEK01.md)
 
 ## 샷레시피는 어떻게 찍나요?
 

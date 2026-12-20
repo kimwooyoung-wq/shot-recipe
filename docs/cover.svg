@@ -1,11 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420">
-<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ff984c"/><stop offset="1" stop-color="#ffe0a6"/></linearGradient></defs>
-<rect width="1200" height="420" fill="#231712"/><path fill="url(#sky)" d="M580 0H1200V420H580Z"/>
+<title>샷레시피 촬영 시안 · 구도 정렬, 자동 보정, 2번 저장</title>
+<style>
+@keyframes frameShot {
+  0%,15% {transform:translate(90px,32px) scale(.9);filter:saturate(.45) brightness(.75)}
+  46% {transform:translate(0,0);filter:saturate(.6) brightness(.8)}
+  64%,92% {transform:translate(0,0);filter:saturate(1.15) brightness(1.04)}
+}
+@keyframes guideShot {0%,48%{opacity:1} 58%,100%{opacity:0}}
+@keyframes lockShot {0%,45%,72%,100%{opacity:0} 50%,67%{opacity:1}}
+@keyframes saveShot {0%,71%,96%,100%{opacity:0} 76%,92%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ .shotScene,.shotGuide,.shotLock,.shotSave {animation:frameShot 12s ease-in-out infinite}
+ .shotScene {transform-origin:790px 185px}
+ .shotGuide {animation-name:guideShot}
+ .shotLock {animation-name:lockShot}
+ .shotSave {animation-name:saveShot}
+}
+.paused * {animation-play-state:paused!important}
+</style>
+<defs><clipPath id="view"><rect x="580" width="620" height="420"/></clipPath><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ff984c"/><stop offset="1" stop-color="#ffe0a6"/></linearGradient></defs>
+<rect width="1200" height="420" fill="#231712"/><g clip-path="url(#view)"><g class="shotScene"><rect x="300" y="-100" width="1100" height="660" fill="url(#sky)"/><rect x="300" y="285" width="1100" height="300" fill="#8e4229"/><path fill="url(#sky)" d="M300 -100H1400V300H300Z"/>
 <circle cx="963" cy="175" r="97" fill="#fff1c7"/>
 <path fill="#cd6936" d="M580 289V233H617V198H655V260H686V179H735V237H800V251H866V208H890V282H1010V225H1075V163H1120V238H1200V420H580Z"/>
 <path fill="#8e4229" d="M580 285H1200V420H580Z"/>
 <path stroke="#ffbb78" stroke-width="5" d="M869 302h174m-145 22h166m-182 25h126m-70 21h78"/>
 <g fill="#321d16"><circle cx="790" cy="186" r="32"/><path d="M724 420L736 268Q740 219 790 219T844 268L856 420Z"/></g>
+</g><g class="shotGuide">
+<path stroke="white" opacity=".55" fill="none" d="M790 0v420M995 0v420M580 140h620M580 280h620"/>
 <path stroke="#fff6e2" stroke-width="3" stroke-dasharray="9 8" fill="none" d="M712 396L725 260Q732 214 765 211A40 40 0 1 1 815 211Q849 214 855 260L868 396"/>
-<path fill="none" stroke="white" stroke-width="4" d="M625 96V45H678M1102 45H1155V96M625 324V375H678M1102 375H1155V324"/>
-<g font-family="sans-serif" font-weight="bold"><text x="54" y="82" fill="#ffad6c" font-size="24" letter-spacing="5">SHOT RECIPE</text><text x="50" y="183" fill="#fff2dc" font-size="60">구도만 잡으면,</text><text x="50" y="267" fill="#fff2dc" font-size="60">고른 사진처럼.</text><text x="54" y="361" fill="#ffad6c" font-size="24">샷레시피　 /　 Android</text></g></svg>
+</g></g><path fill="none" stroke="white" stroke-width="4" d="M625 96V45H678M1102 45H1155V96M625 324V375H678M1102 375H1155V324"/>
+<g font-family="sans-serif" font-weight="bold"><text x="54" y="82" fill="#ffad6c" font-size="24" letter-spacing="5">SHOT RECIPE</text><text x="50" y="183" fill="#fff2dc" font-size="60">구도만 잡으면,</text><text x="50" y="267" fill="#fff2dc" font-size="60">고른 사진처럼.</text><text x="54" y="361" fill="#ffad6c" font-size="24">샷레시피　 /　 Android</text></g><g class="shotGuide" opacity="1"><rect x="670" y="24" width="440" height="58" rx="29" fill="#211611" fill-opacity=".91"/><text x="890" y="63" text-anchor="middle" font-size="28" fill="#fff4cb" font-weight="bold" font-family="sans-serif">점선에 맞춰 주세요</text></g><g class="shotLock" opacity="0"><rect x="670" y="24" width="440" height="58" rx="29" fill="#211611" fill-opacity=".91"/><text x="890" y="63" text-anchor="middle" font-size="28" fill="#fff4cb" font-weight="bold" font-family="sans-serif">구도 고정  ·  밝기 조절 중</text></g><g class="shotSave" opacity="0"><rect x="670" y="24" width="440" height="58" rx="29" fill="#211611" fill-opacity=".91"/><text x="890" y="63" text-anchor="middle" font-size="28" fill="#fff4cb" font-weight="bold" font-family="sans-serif">✓  2번에 저장  ·  따뜻함 +3</text></g></svg>
